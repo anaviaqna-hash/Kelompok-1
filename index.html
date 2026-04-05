@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsip Agung PBB - Kelompok 7 Utusan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=MedievalSharp&family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+    :root {
+        --parchment: #f4ece1;
+        --dark-wood: #2c1e12;
+        --gold: #d4af37;
+        --royal-red: #8b0000;
+        --ink: #3e2b1e;
+    }
+
+    /* Dasar Responsive */
+    * { box-sizing: border-box; }
+
+    body {
+        background-color: var(--parchment);
+        color: var(--ink);
+        font-family: 'EB Garamond', serif;
+        margin: 0;
+        padding: 0;
+        border: 10px solid var(--dark-wood);
+        min-height: 100vh;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 15px;
+        background: linear-gradient(rgba(44, 30, 18, 0.9), rgba(44, 30, 18, 0.9)), 
+                    url('https://www.transparenttextures.com/patterns/old-map.png');
+        color: var(--gold);
+        border-bottom: 5px double var(--gold);
+    }
+
+    h1 { 
+        font-family: 'Cinzel', serif; 
+        font-size: clamp(1.8em, 5vw, 3.5em); 
+        margin: 0; 
+    }
+
+    .hero-photo-section {
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+    .hero-frame {
+        display: inline-block;
+        padding: 10px;
+        background: #fff;
+        border: clamp(5px, 2vw, 10px) double var(--gold);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        max-width: 100%;
+    }
+
+    .hero-frame img {
+        width: 100%;
+        max-width: 1000px;
+        height: auto;
+        display: block;
+    }
+
+    .hero-caption {
+        font-family: 'Cinzel', serif;
+        font-size: clamp(1em, 3vw, 1.5em);
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    .section-title {
+        text-align: center;
+        font-family: 'MedievalSharp', cursive;
+        font-size: clamp(1.5em, 4vw, 2.5em);
+        margin: 40px 0 20px;
+        color: var(--royal-red);
+    }
+
+    .container-anggota {
+        width: 95%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-bottom: 40px;
+    }
+
+    /* KETUA BOX (Baris Pertama: 1 Orang) */
+    .leader-box {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    /* GRID ANGGOTA (Baris Berikutnya) */
+    .grid-6-anggota {
+        display: grid;
+        gap: 20px;
+        /* Default Mobile: 2 Kolom */
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Desktop/Laptop (min-width: 768px): Menjadi 3 Kolom */
+    @media (min-width: 768px) {
+        .grid-6-anggota {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    .card-anggota {
+        background: #fff9f0;
+        border: 2px solid var(--gold);
+        padding: 15px;
+        text-align: center;
+        box-shadow: 5px 5px 0px var(--dark-wood);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .card-anggota h3 { font-family: 'Cinzel', serif; margin: 0 0 10px 0; font-size: 1.2em; }
+
+    .photo-vault {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .member-img {
+        width: 40%; /* Menyesuaikan agar 2 foto muat dalam 1 card */
+        max-width: 100px;
+        height: auto;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+        border: 2px solid var(--dark-wood);
+    }
+
+    .arrow { font-size: 1.2em; color: var(--royal-red); }
+
+    .materi-box {
+        width: 90%;
+        max-width: 800px;
+        margin: 50px auto;
+        padding: clamp(20px, 5vw, 50px);
+        background: #fffcf5;
+        border: 1px solid #d3c4a8;
+        box-shadow: inset 0 0 30px rgba(0,0,0,0.05);
+        line-height: 1.6;
+    }
+
+    .materi-box h2 { font-family: 'Cinzel', serif; color: var(--royal-red); text-align: center; font-size: 1.8em; }
+    
+    footer {
+        text-align: center;
+        padding: 30px 10px;
+        background: var(--dark-wood);
+        color: var(--gold);
+        font-size: 0.9em;
+    }
+
+    /* Penyesuaian khusus untuk layar sangat kecil */
+    @media (max-width: 480px) {
+        body { border-width: 5px; }
+        .photo-vault { gap: 5px; }
+        .card-anggota { padding: 8px; }
+        .card-anggota p { font-size: 0.85em; }
+        .member-img { border-width: 1px; }
+    }
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>PBB</h1>
+        <p style="color: var(--gold); font-size: 0.9em; letter-spacing: 2px;">Perserikatan Bangsa Bangsa</p>
+    </header>
+
+    <section class="hero-photo-section">
+        <div class="hero-frame">
+            <img src="bersama2.jpeg" alt="Foto Bersama">
+            <div class="hero-caption">Kelompok Bangsawan (1)</div>
+        </div>
+    </section>
+
+    <div class="container-anggota">
+        <h2 class="section-title">Anggota Kelompok</h2>
+
+        <div class="leader-box">
+            <div class="card-anggota">
+                <div class="photo-vault">
+                    <img src="katua.jpeg" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="geo.jpeg" class="member-img">
+                </div>
+                <p><b>Geoffrey Febrian Chrisdianto</b></p>
+            </div>
+        </div>
+
+        <div class="grid-6-anggota">
+            <div class="card-anggota">
+                <div class="photo-vault">
+                    <img src="kinan.jpeg" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="kin.jpeg" class="member-img">
+                </div>
+                <p>Kinanti Faridatul Qoiriyah</p>
+            </div>
+
+            <div class="card-anggota">
+                <div class="photo-vault">
+                    <img src="tiara.jpeg" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="virrr.jpeg" class="member-img">
+                </div>
+                <p>Ayu Tiara Virnanda</p>
+            </div>
+
+            <div class="card-anggota">
+                <div class="photo-vault">
+                    <img src="jales.jpeg" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="les.jpeg" class="member-img">
+                </div>
+                <p>Jaleswaradigna Ramantha Hadi</p>
+            </div>
+
+            <div class="card-anggota">
+                <div class="photo-vault">
+                    <img src="ana.jpeg" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="na.jpeg" class="member-img">
+                </div>
+                <p>Ana Vi'aduzzaqqia</p>
+            </div>
+
+            <div class="card-anggota">
+                <div class="photo-vault">
+                    <img src="cia.jpeg" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="ia.jpeg" class="member-img">
+                </div>
+                <p>Alleycia Aqilah Rifanie</p>
+            </div>
+
+            <div class="card-anggota">
+                <div class="photo-vault">
+                    <img src="maurine.jpeg" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="rine.jpeg" class="member-img">
+                </div>
+                <p>Maurine Putri Wulandari</p>
+            </div>
+        </div>
+    </div>
+
+    <article class="materi-box">
+        <p style="text-align: center; font-size: 2.5em; margin: 0;">📜</p>
+        <h2>Ringkasan Materi Perserikatan Bangsa-Bangsa (PBB)</h2>
+        
+        <h3>1. Pengertian dan Sejarah Awal PBB</h3>
+        <p>PBB umumnya merujuk pada Perserikatan Bangsa-Bangsa (United Nations), organisasi internasional terbesar yang didirikan pada 24 Oktober 1945 untuk menjaga perdamaian, keamanan internasional, dan meningkatkan kerja sama antarnegara. PBB beranggotakan 193 negara. <br>Liga Bangsa-Bangsa dianggap gagal mencegah meletusnya Perang Dunia II (1939–1945). Untuk mencegah meletusnya Perang Dunia Ketiga yang tidak diinginkan oleh seluruh umat manusia, pada tahun 1945 PBB didirikan untuk menggantikan Liga Bangsa-Bangsa yang gagal dalam rangka untuk memelihara perdamaian internasional, dan meningkatkan kerjasama dalam memecahkan masalah ekonomi, sosial, dan kemanusiaan internasional.
+</p>
+
+        <h3>2. Tahun Berdirinya PBB </h3>
+        <p style="text-align: justify;">PBB (Perserikatan Bangsa-Bangsa) resmi berdiri pada 24 Oktober 1945. Tanggal ini ditetapkan sebagai hari berdirinya PBB karena pada saat itu Piagam PBB mulai berlaku secara resmi setelah disetujui oleh negara-negara pendiri. Dengan berlakunya piagam tersebut, PBB mulai menjalankan fungsi dan perannya sebagai organisasi internasional.
+Tahun 1945 menjadi titik penting dalam sejarah dunia karena merupakan akhir dari Perang Dunia II. Setelah perang tersebut, negara-negara di dunia menyadari pentingnya kerja sama untuk mencegah konflik besar terulang kembali. Oleh karena itu, dibentuklah PBB sebagai wadah bersama untuk menjaga perdamaian dunia. <br> 
+Tahun berdirinya PBB memiliki makna sebagai awal terbentuknya sistem kerja sama internasional yang lebih terorganisir setelah berakhirnya Perang Dunia II. Berdirinya PBB menunjukkan adanya kesadaran dari negara-negara di dunia bahwa perdamaian tidak dapat dijaga secara sendiri, melainkan harus melalui kerja sama bersama.
+Selain itu, berdirinya PBB juga menjadi upaya untuk mencegah terjadinya perang besar di masa depan dengan mengutamakan penyelesaian masalah secara damai. PBB juga menjadi simbol harapan bagi dunia untuk menciptakan kehidupan yang lebih aman, stabil, dan harmonis antarnegara.</p>
+
+        <h3>3. Tujuan PBB</h3>
+        <p style="text-align: justify;">Secara teoretis adalah menciptakan tatanan dunia yang damai dan stabil melalui upaya menjaga perdamaian dan keamanan internasional, mengembangkan hubungan persahabatan antarbangsa berdasarkan prinsip kesetaraan dan hak menentukan nasib sendiri, serta mendorong kerja sama internasional dalam bidang ekonomi, sosial, budaya, dan kemanusiaan. Selain itu, PBB juga bertujuan menegakkan dan melindungi hak asasi manusia bagi seluruh umat manusia tanpa diskriminasi, sehingga tercipta kesejahteraan global yang berkeadilan.</p>
+        <h3>4. Peran PBB</h3>
+        <p>Palam praktiknya adalah sebagai pelaksana dari tujuan-tujuan tersebut melalui berbagai fungsi strategis, seperti menjaga perdamaian dunia dengan mengirim pasukan penjaga perdamaian ke wilayah konflik, menjadi mediator dalam penyelesaian sengketa internasional secara damai, serta memberikan bantuan kemanusiaan kepada negara atau masyarakat yang terdampak bencana dan konflik. Selain itu, PBB juga berperan sebagai forum internasional bagi negara-negara untuk berdiskusi dan mengambil keputusan bersama, serta sebagai pembentuk norma dan standar global yang mengatur hubungan internasional demi terciptanya ketertiban dunia.</p>
+   <h3>5. Negara Pelopor PBB</h3>
+   <p style="text-align: justify;">PBB didirikan pada 24 Oktober 1945 oleh 50 negara (kemudian 51) setelah Perang Dunia II untuk menjaga perdamaian dunia, dengan Amerika Serikat, Inggris, Uni Soviet (Rusia), Prancis, dan China sebagai pelopor utama. Tokoh kunci pemrakarsanya adalah Franklin D. Roosevelt (AS), Winston Churchill (Inggris), dan Josef Stalin (Uni Soviet).</p>
+   <h3>6. Kapan Indonesia Bergabung? </h3>
+   <p style="text-align: justify;">Indonesia resmi menjadi anggota Perserikatan Bangsa-Bangsa (PBB) yang ke-60 pada tanggal 28 September 1950. Pengukuhan ini terjadi melalui Resolusi Dewan Keamanan PBB dan Sidang Umum PBB, kurang dari satu tahun setelah pengakuan kedaulatan oleh Belanda. Tetapi,  Indonesia sempat keluar dari PBB pada 20 Januari 1965, namun masuk kembali menjadi anggota pada 28 September 1966.</p>
+<h3>7. Peran Indonesia? </h3>
+   <p style="text-align: justify;">Indonesia memainkan peran yang sangat strategis dan aktif di Perserikatan Bangsa-Bangsa (PBB) sebagai wujud nyata dari amanat konstitusi untuk ikut serta menjaga ketertiban dunia. Sebagai salah satu kontributor terbesar pasukan perdamaian (Misi Pemeliharaan Perdamaian PBB), Indonesia secara rutin mengirimkan ribuan personel TNI dan Polri ke berbagai wilayah konflik di dunia. Selain itu, Indonesia telah beberapa kali dipercaya menjadi Anggota Tidak Tetap Dewan Keamanan PBB serta Dewan Hak Asasi Manusia PBB, yang menunjukkan tingginya kepercayaan internasional terhadap diplomasi Indonesia. Di panggung global, Indonesia sering kali berperan sebagai jembatan (bridge builder) bagi kepentingan negara-negara berkembang, aktif menyuarakan isu kemerdekaan Palestina, serta mendorong pencapaian target Pembangunan Berkelanjutan (SDGs) demi terciptanya perdamaian dan keadilan global yang inklusif.</p>
+    
+</article>
+    <footer>
+        <p>&copy; 2026 - Kelompok Bangsawan</p>
+    </footer>
+
+</body>
+</html>

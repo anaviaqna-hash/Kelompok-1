@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsip Agung PBB - Kelompok 7 Utusan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=MedievalSharp&family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --parchment: #f4ece1;
+            --dark-wood: #2c1e12;
+            --gold: #d4af37;
+            --royal-red: #8b0000;
+            --ink: #3e2b1e;
+        }
+
+        body {
+            background-color: var(--parchment);
+            color: var(--ink);
+            font-family: 'EB Garamond', serif;
+            margin: 0;
+            padding: 0;
+            border: 15px solid var(--dark-wood);
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(rgba(44, 30, 18, 0.9), rgba(44, 30, 18, 0.9)), 
+                        url('https://www.transparenttextures.com/patterns/old-map.png');
+            color: var(--gold);
+            border-bottom: 5px double var(--gold);
+        }
+
+        h1 { font-family: 'Cinzel', serif; font-size: 3.5em; margin: 0; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+
+        /* FOTO BERSAMA PALING ATAS */
+        .hero-photo-section {
+            text-align: center;
+            padding: 40px 20px;
+            background: #fffcf5;
+        }
+
+        .hero-frame {
+            display: inline-block;
+            padding: 20px;
+            background: #fff;
+            border: 10px double var(--gold);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            max-width: 90%;
+        }
+
+        .hero-frame img {
+            width: 1000px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            filter: sepia(10%);
+        }
+
+        .hero-caption {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5em;
+            margin-top: 15px;
+            color: var(--dark-wood);
+            font-weight: bold;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'MedievalSharp', cursive;
+            font-size: 2.5em;
+            margin: 50px 0 30px;
+            color: var(--royal-red);
+        }
+
+        /* TATA LETAK ANGGOTA */
+        .container-anggota {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .leader-box {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .grid-6-anggota {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card-anggota {
+            background: #fff9f0;
+            border: 2px solid var(--gold);
+            padding: 15px;
+            text-align: center;
+            box-shadow: 6px 6px 0px var(--dark-wood);
+            transition: 0.3s;
+        }
+
+        .card-anggota:hover { transform: scale(1.03); }
+
+        .card-anggota h3 { font-family: 'Cinzel', serif; margin-bottom: 10px; color: var(--dark-wood); }
+
+        .photo-vault {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        /* UKURAN FOTO SEMUA ANGGOTA DISERAGAMKAN */
+        .member-img {
+            width: 120px;
+            height: 160px;
+            object-fit: cover;
+            border: 2px solid var(--dark-wood);
+            background: #eee;
+        }
+
+        .arrow { font-size: 1.8em; color: var(--royal-red); font-weight: bold; }
+
+        /* MATERI */
+        .materi-box {
+            max-width: 850px;
+            margin: 80px auto;
+            padding: 50px;
+            background: #fffcf5;
+            border: 1px solid #d3c4a8;
+            box-shadow: inset 0 0 50px rgba(0,0,0,0.05);
+            line-height: 1.8;
+        }
+
+        .materi-box h2 { font-family: 'Cinzel', serif; color: var(--royal-red); text-align: center; font-size: 2.2em; }
+        .materi-box h3 { border-bottom: 2px solid var(--gold); display: inline-block; margin-top: 25px; font-family: 'Cinzel', serif; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark-wood);
+            color: var(--gold);
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Arsip Agung PBB</h1>
+        <p style="color: var(--gold); font-size: 1.2em; letter-spacing: 2px;">PRO JUSTITIA ET PACE</p>
+    </header>
+
+    <section class="hero-photo-section">
+        <div class="hero-frame">
+            <img src="bersama.jpeg" alt="Foto Bersama Agung">
+            <div class="hero-caption">Dewan Penjaga Perdamaian: [Nama Kelompok Anda]</div>
+        </div>
+    </section>
+
+    <div class="container-anggota">
+        <h2 class="section-title">Para Utusan Delegasi</h2>
+
+        <div class="leader-box">
+            <div class="card-anggota">
+                <h3>Ketua Delegasi</h3>
+                <div class="photo-vault">
+                    <img src="https://via.placeholder.com/120x160?text=Foto+1A" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="https://via.placeholder.com/120x160?text=Foto+1B" class="member-img">
+                </div>
+                <p><b>[Nama Ketua]</b></p>
+            </div>
+        </div>
+
+        <div class="grid-6-anggota">
+            <div class="card-anggota">
+                <h3>Anggota II</h3>
+                <div class="photo-vault">
+                    <img src="https://via.placeholder.com/120x160?text=2A" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="https://via.placeholder.com/120x160?text=2B" class="member-img">
+                </div>
+                <p>[Nama Anggota]</p>
+            </div>
+
+            <div class="card-anggota">
+                <h3>Anggota III</h3>
+                <div class="photo-vault">
+                    <img src="https://via.placeholder.com/120x160?text=3A" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="https://via.placeholder.com/120x160?text=3B" class="member-img">
+                </div>
+                <p>[Nama Anggota]</p>
+            </div>
+
+            <div class="card-anggota">
+                <h3>Anggota IV</h3>
+                <div class="photo-vault">
+                    <img src="https://via.placeholder.com/120x160?text=4A" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="https://via.placeholder.com/120x160?text=4B" class="member-img">
+                </div>
+                <p>[Nama Anggota]</p>
+            </div>
+
+            <div class="card-anggota">
+                <h3>Anggota V</h3>
+                <div class="photo-vault">
+                    <img src="https://via.placeholder.com/120x160?text=5A" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="https://via.placeholder.com/120x160?text=5B" class="member-img">
+                </div>
+                <p>[Nama Anggota]</p>
+            </div>
+
+            <div class="card-anggota">
+                <h3>Anggota VI</h3>
+                <div class="photo-vault">
+                    <img src="https://via.placeholder.com/120x160?text=6A" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="https://via.placeholder.com/120x160?text=6B" class="member-img">
+                </div>
+                <p>[Nama Anggota]</p>
+            </div>
+
+            <div class="card-anggota">
+                <h3>Anggota VII</h3>
+                <div class="photo-vault">
+                    <img src="https://via.placeholder.com/120x160?text=7A" class="member-img">
+                    <span class="arrow">➔</span>
+                    <img src="https://via.placeholder.com/120x160?text=7B" class="member-img">
+                </div>
+                <p>[Nama Anggota]</p>
+            </div>
+        </div>
+    </div>
+
+    <article class="materi-box">
+        <p style="text-align: center; font-size: 2.5em; margin: 0;">📜</p>
+        <h2>Manuskrip Perserikatan Bangsa-Bangsa</h2>
+        
+        <h3>I. Akar Sejarah & Kelahiran</h3>
+        <p>Pasca Perang Dunia II pada 24 Oktober 1945, PBB didirikan untuk menjaga perdamaian abadi. Piagam PBB ditandatangani di San Francisco oleh 50 negara pendiri.</p>
+
+        <h3>II. Tokoh Utama & Negara Pendiri</h3>
+        <p>Tokoh kuncinya meliputi Franklin D. Roosevelt (AS) dan Winston Churchill (Inggris). Anggota tetap Dewan Keamanan adalah AS, Inggris, Prancis, Rusia, dan Tiongkok.</p>
+
+        <h3>III. Eksistensi Indonesia</h3>
+        <p>Indonesia bergabung pada <b>28 September 1950</b> sebagai anggota ke-60. Sempat keluar pada 1965 namun kembali aktif setahun kemudian (1966).</p>
+
+        <h3>IV. Misi Perdamaian & Tujuan</h3>
+        <p>Indonesia berkontribusi melalui <b>Pasukan Garuda</b>. Tujuan utama bergabung adalah mewujudkan ketertiban dunia sesuai amanat alinea ke-4 Pembukaan UUD 1945.</p>
+    </article>
+
+    <footer>
+        <p>&copy; MMXXVI - Delegasi Agung Kelompok [Nama Kelompok]</p>
+    </footer>
+
+</body>
+</html>
